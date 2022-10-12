@@ -1,4 +1,3 @@
-## C++
 Main task is create radar control software on c++.   
 
 
